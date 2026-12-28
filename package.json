@@ -1,0 +1,24 @@
+{
+  "name": "moneytrack",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "test": "node --test src/domain.test.js",
+    "test:render": "node scripts/verify-render.mjs",
+    "format": "prettier --write src scripts vite.config.js index.html README.md VALIDACION.md package.json"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "chart.js": "^4.4.8",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0",
+    "esbuild": "^0.28.2",
+    "prettier": "3.6.2"
+  }
+}
